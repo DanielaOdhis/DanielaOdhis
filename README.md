@@ -2,7 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,50:7c3aed,100:ec4899&height=200&section=header&text=Daniela%20Odhiambo&fontSize=52&fontColor=ffffff&desc=Developer%20%E2%80%A2%20Trader%20%E2%80%A2%20C.E.O&descSize=20&descAlignY=72&fontAlignY=38&animation=fadeIn" />
 </div>
 
-
 <br/>
 
 <p align="center">
